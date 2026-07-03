@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Apps | ยกระดับดิจิทัลไลฟ์สไตล์</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- เรียกใช้ไอคอนจาก FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- คอนเทนเนอร์สำหรับพื้นหลังฝนดาวตก -->
+    <div id="star-container"></div>
+
+    <!-- แถบนำทาง (Navbar) -->
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-gem"></i> PremiumApp</div>
+        
+        <div class="nav-links">
+            <a href="#home">หน้าหลัก</a>
+            <a href="#products">สินค้า</a>
+            <a href="#contact">ติดต่อเรา</a>
+        </div>
+        
+        <div class="nav-actions">
+            <button class="search-btn"><i class="fas fa-search"></i> ค้นหา</button>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- ส่วนหน้าหลัก -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>ELEVATE YOUR DIGITAL LIFE</h1>
+            <p>สัมผัสประสบการณ์แอพพลิเคชั่นระดับพรีเมี่ยม ในราคาสุดคุ้ม พร้อมบริการดูแลตลอด 24 ชั่วโมง</p>
+            <a href="#products" class="cta-btn">ดูสินค้าทั้งหมด</a>
+        </div>
+    </section>
+
+    <!-- ส่วนสินค้า -->
+    <section id="products" class="products">
+        <h2>แอพพรีเมี่ยมของเรา</h2>
+        <div class="product-grid">
+            <div class="card">
+                <div class="card-img"><i class="fas fa-laptop-code"></i></div>
+                <h3>PRO EDITING</h3>
+                <p>฿ 299 / เดือน</p>
+                <p class="desc">สุดยอดแอพตัดต่อวิดีโอและแต่งรูปภาพระดับมืออาชีพ</p>
+                <button class="buy-btn">สั่งซื้อเลย</button>
+            </div>
+            
+            <div class="card">
+                <div class="card-img"><i class="fas fa-shield-alt"></i></div>
+                <h3>SECURITY SUITE</h3>
+                <p>฿ 199 / เดือน</p>
+                <p class="desc">ปกป้องข้อมูลของคุณด้วยระบบรักษาความปลอดภัยขั้นสูงสุด</p>
+                <button class="buy-btn">สั่งซื้อเลย</button>
+            </div>
+            
+            <div class="card">
+                <div class="card-img"><i class="fas fa-film"></i></div>
+                <h3>ENTERTAINMENT HUB</h3>
+                <p>฿ 149 / เดือน</p>
+                <p class="desc">รวมทุกความบันเทิงระดับ 4K ไว้ในที่เดียว ไม่มีโฆษณาคั่น</p>
+                <button class="buy-btn">สั่งซื้อเลย</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนติดต่อเรา -->
+    <section id="contact" class="contact">
+        <h2>ติดต่อเรา</h2>
+        <p>ทีมงาน VIP Support พร้อมดูแลคุณตลอดการใช้งาน</p>
+        <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> vip@premiumapp.com</p>
+            <p><i class="fab fa-line"></i> @PremiumApp_VIP</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
